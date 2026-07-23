@@ -1,0 +1,135 @@
+{
+    "catalogoAudios": [
+        {
+            "tipo": "Cancion",
+            "artista": "The Weeknd",
+            "album": "After Hours",
+            "genero": "Synthwave / Pop",
+            "titulo": "Blinding Lights",
+            "duracion": 200,
+            "id": "CAN-001"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Queen",
+            "album": "A Night at the Opera",
+            "genero": "Rock Clásico",
+            "titulo": "Bohemian Rhapsody",
+            "duracion": 355,
+            "id": "CAN-002"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Karol G",
+            "album": "KG0516",
+            "genero": "Reggaetón / Urbano",
+            "titulo": "Bichota",
+            "duracion": 178,
+            "id": "CAN-003"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "Miles Davis",
+            "album": "Kind of Blue",
+            "genero": "Jazz",
+            "titulo": "Blue in Green",
+            "duracion": 337,
+            "id": "CAN-004"
+        },
+        {
+            "tipo": "Cancion",
+            "artista": "deadmau5",
+            "album": "For Lack of a Better Name",
+            "genero": "Electrónica / Progressive House",
+            "titulo": "Strobe",
+            "duracion": 637,
+            "id": "CAN-005"
+        },
+        {
+            "descripcion": "Un desglose detallado sobre el impacto de los LLM en el desarrollo de software y el futuro laboral de los ingenieros.",
+            "tipo": "Podcast",
+            "tematica": "Tecnología",
+            "anfitrion": "Carlos Santamaría",
+            "episodio": 1,
+            "titulo": "Inteligencia Artificial: ¿Aliada o Enemiga?",
+            "duracion": 2700,
+            "id": "POD-101"
+        },
+        {
+            "descripcion": "Analizamos las pistas e hipótesis de uno de los casos fríos más enigmáticos de la década de los 80.",
+            "tipo": "Podcast",
+            "tematica": "True Crime / Misterio",
+            "anfitrion": "Elena Mendoza",
+            "episodio": 12,
+            "titulo": "El Misterio de la Habitación 104",
+            "duracion": 3450,
+            "id": "POD-102"
+        },
+        {
+            "descripcion": "Cinco hábitos respaldados por la neurociencia para optimizar tus primeras tres horas del día laboral.",
+            "tipo": "Podcast",
+            "tematica": "Crecimiento Personal",
+            "anfitrion": "Dr. Mario Alonso",
+            "episodio": 4,
+            "titulo": "Hackea tu Productividad Matutina",
+            "duracion": 1500,
+            "id": "POD-103"
+        }
+    ],
+    "catalogoProductos": [
+        {
+            "descripcion": "Acceso exclusivo a la transmisión en vivo, cámaras en 360 grados y sesión de preguntas y respuestas con los artistas invitados.",
+            "precio": 14.99,
+            "id": "PROD-001",
+            "nombre": "Pase de Backstage Virtual - Concierto Pop Anual"
+        },
+        {
+            "descripcion": "Descarga completa del último álbum remasterizado en calidad de estudio con comentarios en audio del director.",
+            "precio": 9.99,
+            "id": "PROD-002",
+            "nombre": "Álbum Digital Deluxe (Audio de Alta Fidelidad - FLAC)"
+        },
+        {
+            "descripcion": "Código canjeable por 30 días de reproducción sin publicidad y descargas ilimitadas en modo offline.",
+            "precio": 5.99,
+            "id": "PROD-003",
+            "nombre": "Suscripción Premium Mensual (Tarjeta de Regalo)"
+        }
+    ],
+    "usuarios": [{
+        "misPlaylists": [
+            {
+                "audios": ["CAN-001"],
+                "nombre": "Rock"
+            },
+            {
+                "audios": [
+                    "POD-102",
+                    "POD-103"
+                ],
+                "nombre": "Podcast para dormir"
+            },
+            {
+                "audios": [],
+                "nombre": "Pop"
+            },
+            {
+                "audios": [],
+                "nombre": "Hola"
+            },
+            {
+                "audios": [],
+                "nombre": "Mas"
+            }
+        ],
+        "estadisticas": {
+            "reproducciones": 6173,
+            "comprasRealizadas": 0
+        },
+        "misCompras": [],
+        "correo": "roxana.arciaa@gmail.com",
+        "alias": "Rosanna",
+        "contrasena": "123456",
+        "user": "ro123"
+    }]
+}
